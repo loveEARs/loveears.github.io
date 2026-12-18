@@ -17,3 +17,14 @@
 .header .more-links a:hover,.header .more-links a:focus-visible{background:var(--wash)}
 .header .more-links a[aria-current=page]{border-left-color:var(--rust);background:var(--wash);color:var(--heading);font-weight:650}
 @media(max-width:885px){.header-inner{position:relative;height:auto;min-height:76px;flex-wrap:wrap;padding-block:14px}.menu-toggle{display:block}.header nav{display:none;flex-basis:100%;flex-direction:column;align-items:stretch;gap:0}.header nav.open{display:flex}.header nav a{font-size:1rem;padding:9px}.header .more-nav{margin:5px 0 0 9px}.header .more-nav summary{width:34px;height:34px}.header .more-links{position:static;width:100%;max-width:100%;box-shadow:none;margin-top:8px;border-radius:2px}}
+
+/* Larger, heading-inspired navigation labels. */
+.header nav> a{font-size:1.65rem;font-weight:650;letter-spacing:-.025em;line-height:1.25;white-space:nowrap;color:var(--heading)}
+.header nav{gap:20px}
+.header .more-links a{font-size:1.05rem;font-weight:550}
+.header .more-links{width:245px}
+.publication-section .section-heading{justify-content:flex-end}
+#software-data{scroll-margin-top:24px}
+.software-download{display:inline-block;font-weight:650;background:var(--accent);color:white;padding:.55rem .85rem;border-radius:3px;text-decoration:none}
+.software-download:hover{background:var(--heading);color:white}
+@media(max-width:1120px){.header-inner{position:relative;height:auto;min-height:76px;flex-wrap:wrap;padding-block:14px}.menu-toggle{display:block}.header nav{display:none;flex-basis:100%;flex-direction:column;align-items:stretch;gap:0}.header nav.open{display:flex}.header nav> a{font-size:1.3rem;padding:10px}.header .more-nav{margin:5px 0 0 9px}.header .more-links{position:static;width:100%;max-width:100%;box-shadow:none;margin-top:8px;border-radius:2px}}

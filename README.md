@@ -15,5 +15,5 @@ In repository Settings → Pages, select Deploy from a branch, main, /(root). Th
 - Existing public page paths retained, including /contact/ for publications.
 - Bibliography filters support year and keyword search.
 - Media temporarily references the WordPress-hosted copies. Download and replace all required media with local optimized images before retiring WordPress. Some historical images and links require verification.
-- Software page and prospective-student contact page are preliminary; confirm repository links, availability and wording.
+- Software & data is now part of News; the former /software/ path redirects there. Confirm remaining repository links and prospective-student contact information.
 - This first version uses plain HTML/CSS/JS for a zero-build deployment. It can be refactored to Astro later.
