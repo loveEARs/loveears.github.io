@@ -1,4 +1,4 @@
-# Zhuang Research Lab website
+# Zhuang Lab website
 
 Initial review version of Guangsheng Zhuang's academic site, migrated from the public pages in the December 18, 2026 WordPress content export. The original XML and its account metadata are not included in this public repository.
 
