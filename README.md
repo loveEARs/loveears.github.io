@@ -17,3 +17,5 @@ In repository Settings → Pages, select Deploy from a branch, main, /(root). Th
 - Media temporarily references the WordPress-hosted copies. Download and replace all required media with local optimized images before retiring WordPress. Some historical images and links require verification.
 - Software & data is now part of News; the former /software/ path redirects there. Confirm remaining repository links and prospective-student contact information.
 - This first version uses plain HTML/CSS/JS for a zero-build deployment. It can be refactored to Astro later.
+
+- Facilities galleries display the original photo links in compact responsive grids. The lab-operation video is hosted directly in `assets/media/` as an optimized MP4 with a poster image.

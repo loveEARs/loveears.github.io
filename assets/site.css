@@ -18,13 +18,34 @@
 .header .more-links a[aria-current=page]{border-left-color:var(--rust);background:var(--wash);color:var(--heading);font-weight:650}
 @media(max-width:885px){.header-inner{position:relative;height:auto;min-height:76px;flex-wrap:wrap;padding-block:14px}.menu-toggle{display:block}.header nav{display:none;flex-basis:100%;flex-direction:column;align-items:stretch;gap:0}.header nav.open{display:flex}.header nav a{font-size:1rem;padding:9px}.header .more-nav{margin:5px 0 0 9px}.header .more-nav summary{width:34px;height:34px}.header .more-links{position:static;width:100%;max-width:100%;box-shadow:none;margin-top:8px;border-radius:2px}}
 
-/* Larger, heading-inspired navigation labels. */
-.header nav> a{font-size:1.65rem;font-weight:650;letter-spacing:-.025em;line-height:1.25;white-space:nowrap;color:var(--heading)}
-.header nav{gap:20px}
-.header .more-links a{font-size:1.05rem;font-weight:550}
-.header .more-links{width:245px}
 .publication-section .section-heading{justify-content:flex-end}
 #software-data{scroll-margin-top:24px}
 .software-download{display:inline-block;font-weight:650;background:var(--accent);color:white;padding:.55rem .85rem;border-radius:3px;text-decoration:none}
 .software-download:hover{background:var(--heading);color:white}
-@media(max-width:1120px){.header-inner{position:relative;height:auto;min-height:76px;flex-wrap:wrap;padding-block:14px}.menu-toggle{display:block}.header nav{display:none;flex-basis:100%;flex-direction:column;align-items:stretch;gap:0}.header nav.open{display:flex}.header nav> a{font-size:1.3rem;padding:10px}.header .more-nav{margin:5px 0 0 9px}.header .more-links{position:static;width:100%;max-width:100%;box-shadow:none;margin-top:8px;border-radius:2px}}
+
+/* Compact, responsive galleries for the laboratory facilities page. */
+.facilities .facility-intro{max-width:92ch}
+.facilities .facility-intro p{font-weight:400}
+.facility-section{padding:26px 0 30px;border-top:1px solid var(--line)}
+.facility-section:first-of-type{margin-top:24px}
+.facility-section h2{font-size:clamp(1.5rem,2.5vw,1.9rem)}
+.lab-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(200px,245px);gap:24px;align-items:start}
+.facility-gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:12px 0 20px;align-items:start}
+.facilities .facility-gallery figure{margin:0;min-width:0}
+.facility-gallery a{display:block;overflow:hidden;border:1px solid var(--line);border-radius:4px;background:var(--wash)}
+.facilities .facility-gallery img{width:100%;height:148px;object-fit:cover;display:block;transition:transform .18s}
+.facility-gallery a:hover img,.facility-gallery a:focus-visible img{transform:scale(1.035)}
+.facilities .facility-gallery figcaption{font-size:.82rem;line-height:1.5;margin:7px 0 0}
+.instrument-gallery{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:0}
+.facilities .instrument-gallery img{height:132px}
+.prep-gallery{grid-template-columns:repeat(2,minmax(0,1fr));max-width:690px;gap:18px}
+.facilities .prep-gallery img{height:205px}
+.facilities .compute-gallery img,.facilities .grain-gallery img{object-fit:contain;height:132px}
+.field-moments{grid-template-columns:repeat(3,minmax(0,1fr));max-width:780px}
+.facilities .operation-video{margin:0;background:var(--wash);padding:9px;border-radius:5px;border:1px solid var(--line)}
+.operation-video video{display:block;width:100%;height:auto;max-height:420px;aspect-ratio:480/854;background:#172b30;border-radius:3px;object-fit:contain}
+.facilities .operation-video figcaption{padding:4px 3px;font-size:.83rem;line-height:1.5}
+.operation-video figcaption strong,.operation-video figcaption span{display:block}
+@media(max-width:850px){.facility-gallery{grid-template-columns:repeat(3,minmax(0,1fr))}.lab-layout{grid-template-columns:minmax(0,1fr) minmax(160px,220px);gap:15px}.instrument-gallery,.prep-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.facilities .facility-gallery img{height:125px}}
+@media(max-width:560px){.lab-layout{grid-template-columns:1fr}.facility-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.facilities .facility-gallery img{height:125px}.facilities .operation-video{max-width:250px;margin-inline:auto}.facilities .prep-gallery img{height:145px}}
+@media(prefers-reduced-motion:reduce){.facility-gallery img{transition:none}}
